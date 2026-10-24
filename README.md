@@ -14,6 +14,15 @@ Recently leading **AI-augmented SDLC** adoption at f.technology — building the
 
 ---
 
+### Featured projects
+
+- [**aws-serverless-reference-architecture**](https://github.com/massimoselvi/aws-serverless-reference-architecture) — Event-driven AWS serverless reference architecture with CDK, ADRs, and diagrams
+- [**ai-augmented-sdlc-playbook**](https://github.com/massimoselvi/ai-augmented-sdlc-playbook) — Prompt patterns, governance, and tooling for adopting AI in the SDLC
+- [**laravel-to-serverless-migration**](https://github.com/massimoselvi/laravel-to-serverless-migration) — Patterns and IaC examples for migrating Laravel monoliths to AWS serverless
+- [**adr-rfc-templates**](https://github.com/massimoselvi/adr-rfc-templates) — Opinionated ADR/RFC templates with real-world examples
+
+---
+
 ### Stack
 
 **Programming Languages**
@@ -45,6 +54,18 @@ Recently leading **AI-augmented SDLC** adoption at f.technology — building the
 
 **AI & DevTools**
 [![Kiro](https://img.shields.io/badge/AWS-Kiro-7C3AED?style=flat&logo=amazon-aws&logoColor=white)](https://kiro.dev/) [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)](https://docs.anthropic.com/en/docs/claude-code) [![Gemini Pro](https://img.shields.io/badge/Gemini_Pro-8E75B2?style=flat&logo=googlegemini&logoColor=white)](https://gemini.google.com/) [![ClickUp Brain](https://img.shields.io/badge/ClickUp_Brain-7B68EE?style=flat&logo=clickup&logoColor=white)](https://clickup.com/ai)
+
+---
+
+### GitHub stats
+
+[![Massimo's GitHub stats](https://github-readme-stats.vercel.app/api?username=massimoselvi&show_icons=true&theme=flat&hide_border=true&count_private=true)](https://github.com/massimoselvi) [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=massimoselvi&layout=compact&theme=flat&hide_border=true)](https://github.com/massimoselvi)
+
+---
+
+### Activity graph
+
+[![Massimo's contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=massimoselvi&theme=github-light&hide_border=true)](https://github.com/massimoselvi)
 
 ---
 
