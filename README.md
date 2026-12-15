@@ -59,13 +59,13 @@ Recently leading **AI-augmented SDLC** adoption at f.technology — building the
 
 ### GitHub stats
 
-[![Massimo's GitHub stats](https://github-readme-stats.vercel.app/api?username=massimoselvi&show_icons=true&theme=flat&hide_border=true&count_private=true)](https://github.com/massimoselvi) [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=massimoselvi&layout=compact&theme=flat&hide_border=true)](https://github.com/massimoselvi)
+[![Massimo's GitHub stats](stats-card.svg)](https://github.com/massimoselvi)
 
 ---
 
 ### Activity graph
 
-[![Massimo's contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=massimoselvi&theme=github-light&hide_border=true)](https://github.com/massimoselvi)
+[![Massimo's contribution activity](activity-graph.svg)](https://github.com/massimoselvi)
 
 ---
 
